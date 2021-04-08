@@ -1,5 +1,5 @@
 * Upload the spider_robot code to the Arduino
-* Use the Debug Console to run the test function on the robot
+* Use the Debug Console to run the test function on the robot  
 `w 8 0`
 The robot should do the following:
     1. stand, wait 2 seconds
