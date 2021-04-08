@@ -7,3 +7,5 @@
 12x SG90 servo (3DOF for 4 legs)
 
 1x 3000mhA Li battery (DC12300, 90x43x17mm)
+
+4x screws (M3x25mm)
