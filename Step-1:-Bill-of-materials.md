@@ -8,7 +8,7 @@
 * 4x screws (M3x25mm)
 * 1x HC-06 Bluetooth module (optional)
     * 1x 1kΩ Resistor
-    * 1x 1kΩ Resistor
+    * 1x 2kΩ Resistor
 * 1x PCA9685 PWM Module (optional)
 * 1x HC-SR04 Ultrasonic Sensor (optional)
 * 1x MH-B IR Sensor (optional)
